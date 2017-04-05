@@ -1,4 +1,4 @@
-Pixi is a 16-bit toy VM. It has 7 registers, 16 instructions, and 128 KB of word-addressable memory.
+Pixie is a 16-bit toy VM. It has 7 registers, 16 instructions, and 128 KB of word-addressable memory.
 
 # Registers
 
