@@ -1,12 +1,14 @@
-## Registers
+Pixi is a 16-bit toy VM. It has 7 registers, 16 instructions, and 128 KB of word-addressable memory.
+
+# Registers
 
 The VM has a total of 7 registers: 4 general-purpose registers, `R0`, `R1`, `R2`, `R3`; stack base and stack pointer registers `SB` and `SP`; and program counter register `PC`. Programs are loaded in memory starting at address `0x0000`. `SB` and `SP` are not treated specially besides being initialized to the address right after the program. `PC` is incremented with each tick and the machine halts once `PC` becomes `0xFFFF`.
 
-## Memory
+# Memory
 
 Memory consists of 65536 16-bit words (128 KB), starts at address `0x000` and ends at `0xFFFF`. Memory is word-addressable. Programs are loaded beginning at address `0x0000`.
 
-## Instructions
+# Instructions
 
 Instructions are encoded as 1, 2, or 3 words with the following schema: most significant 8 bits of the word represent the op code (`0xFF00`), next 4 bits encode the first operand (`0x00F0`), least significant 4 bits encode the second operand (`0x000F`).
 
@@ -46,6 +48,6 @@ Below is the list of op codes. All operations store their result into the first 
 
 `out` - outputs the second operand to the output port specified by the first operand
 
-## I/O
+# I/O
 
 I/O is blocking, performed by the `in` and `out` instructions as detailed above. The VM host can connect an arbitrary number of input and output ports to the VM, which are addressed by the order in which they were added.
