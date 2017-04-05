@@ -1,0 +1,1 @@
+Pixie is a 16-bit word-addressable register VM with 7 registers, 16 op codes, and 128 KB of memory. Dust is an assembler for the VM.
