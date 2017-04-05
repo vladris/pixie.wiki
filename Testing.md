@@ -1,0 +1,1 @@
+Test runner is located under `/test/run.py`. It currently expects a Windows 32-bit compiled version of the VM to be present under `/pixie/vs/Debug/`. Test runner compiles example scripts, invokes the VM to execute them, then checks the actual output against expected output.
