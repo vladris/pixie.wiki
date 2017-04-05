@@ -1,3 +1,7 @@
 * [[Pixie Architecture]]
 * [[Dust Assembler]]
+    * [[BNF Grammar]]
+    * [[Examples]]
 * [[Dedust Disassembler]]
+* [[Development]]
+    * [[Testing]]
