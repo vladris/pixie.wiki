@@ -1,4 +1,10 @@
-## Syntax
+Dust is an assembler for the Pixi VM.
+
+# Usage
+
+Assembler script is `/dust/dust.py`. Usage: `dust.py <input> <output>` where input is an assembly file and output is the desired compiled output.
+
+# Syntax
 
 A line can be either blank, a comment, a label, an instruction, or data. 
 
@@ -30,7 +36,7 @@ Data can be any sequence of numbers. These are simply inlined in the resulting p
 
 See [[BNF Grammar]] for formal language definition.
 
-## Examples
+# Examples
 
 Following is an example program which counts down from 10, outputs numbers, then terminates:
 
